@@ -1,0 +1,6 @@
+# Build outputs
+main
+*.o
+
+# OS files
+.DS_Store
